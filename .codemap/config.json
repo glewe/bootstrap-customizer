@@ -1,0 +1,16 @@
+{
+  "only": [
+    "ejs",
+    "scss",
+    "mjs",
+    "js",
+    "npmrc"
+  ],
+  "mode": "auto",
+  "budgets": {},
+  "routing": {
+    "retrieval": {}
+  },
+  "drift": {},
+  "guidance": {}
+}

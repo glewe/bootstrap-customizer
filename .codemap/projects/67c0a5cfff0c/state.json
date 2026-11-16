@@ -1,0 +1,77 @@
+{
+  "root": "D:\\Dev\\Web Modules\\bootstrap-customizer",
+  "canonical_root": "D:\\Dev\\Web Modules\\bootstrap-customizer",
+  "daemon_instance": "5aead372a914cf96c820697c9dc4aaaf",
+  "generation": 4,
+  "updated_at": "2026-11-16T11:54:42.4551375+01:00",
+  "file_count": 41,
+  "configured_file_count": 40,
+  "hubs": null,
+  "importers": {
+    "src/js/color-modes.js": [
+      "src/js/bootstrap-custom.js"
+    ]
+  },
+  "imports": {
+    "src/js/bootstrap-custom.js": [
+      "src/js/color-modes.js"
+    ]
+  },
+  "recent_events": null,
+  "coverage": {
+    "status": "partial",
+    "notes": [
+      "JavaScript: 1 of 2 project-relative imports did not resolve to a file; those edges are missing (src/js/bootstrap-custom.js -\u003e ../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js)"
+    ],
+    "sources": [
+      {
+        "name": "ast-grep",
+        "status": "authoritative",
+        "languages": [
+          "bash",
+          "c",
+          "cpp",
+          "csharp",
+          "dart",
+          "elixir",
+          "go",
+          "java",
+          "javascript",
+          "kotlin",
+          "lua",
+          "php",
+          "python",
+          "ruby",
+          "rust",
+          "scala",
+          "solidity",
+          "swift",
+          "typescript"
+        ]
+      },
+      {
+        "name": "javascript-unresolved-imports",
+        "status": "mixed",
+        "detail": "JavaScript: 1 of 2 project-relative imports did not resolve to a file; those edges are missing (src/js/bootstrap-custom.js -\u003e ../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js)",
+        "languages": [
+          "javascript"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "code": "unresolved-import",
+        "path": "src/js/bootstrap-custom.js",
+        "message": "import ../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js resolved to no file in the project"
+      }
+    ]
+  },
+  "graph": {
+    "status": "available",
+    "project_root": "D:\\Dev\\Web Modules\\bootstrap-customizer",
+    "filter_fingerprint": "c30920869f14e3f6fb5c26f7b7691a8ca5e6668a5637ca8eee0adeb781b2e3c6",
+    "inventory_fingerprint": "5b0820d5a0c4ad5818ed6e293c393b1f32982c385443a955425bc48a9ad0ea89",
+    "builder_revision": "filegraph-v2",
+    "completed_at": "2026-11-16T11:54:42.4546247+01:00"
+  }
+}
