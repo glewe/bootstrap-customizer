@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-16T11:55:20.5190437+01:00",
+  "root": "d:\\Dev\\Web Modules\\bootstrap-customizer",
+  "branch": "main",
+  "base_ref": "origin/main",
+  "prefix": {
+    "file_count": 26,
+    "hubs": []
+  },
+  "delta": {
+    "changed": [],
+    "risk_files": [],
+    "recent_events": [],
+    "next_steps": [],
+    "open_questions": [
+      "No changed files detected vs origin/main. Confirm the base ref and branch state.",
+      "No recent timeline events matched the lookback window."
+    ]
+  },
+  "prefix_hash": "a266f434c66e4539ae39fba3707c7fa21d87fff7be77f8b36dc208225efd61db",
+  "delta_hash": "2aea9ad0113a06d2049471424eb56c0a213d26c7f0c45809d349ed4f3b03d1d1",
+  "combined_hash": "c03322d492ac4e85dc953446d7bc400f9c9f809195a0bd46fc20bf5859f031f1",
+  "metrics": {
+    "prefix_bytes": 27,
+    "delta_bytes": 224,
+    "total_bytes": 251,
+    "unchanged_bytes": 0,
+    "reuse_ratio": 0,
+    "prefix_reused": false,
+    "delta_reused": false
+  },
+  "agent_history": [
+    {
+      "agent_id": "claude-code",
+      "started_at": "2026-11-16T11:55:20.5190437+01:00",
+      "ended_at": "2026-11-16T11:55:20.5190437+01:00"
+    }
+  ],
+  "changed_files": [],
+  "risk_files": [],
+  "recent_events": [],
+  "next_steps": [],
+  "open_questions": [
+    "No changed files detected vs origin/main. Confirm the base ref and branch state.",
+    "No recent timeline events matched the lookback window."
+  ]
+}
